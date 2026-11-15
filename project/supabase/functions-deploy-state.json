@@ -1,0 +1,13 @@
+{
+  "projectId": "72943368",
+  "functions": {
+    "analyze-image": {
+      "hasChanged": false,
+      "hash": "63e726dce327b28ef33410d25d71f1d58ba763758235fe338f43b01e668d07b5"
+    },
+    "transcribe-audio": {
+      "hasChanged": false,
+      "hash": "16c8ec57653b7824bc82ae29c7e17ba8e71914eebff42a737574a1ae91283652"
+    }
+  }
+}

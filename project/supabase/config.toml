@@ -1,0 +1,9 @@
+project_id = "baseer-ai"
+
+[functions.analyze-image]
+verify_jwt = false
+entrypoint = "./functions/analyze-image/index.ts"
+
+[functions.transcribe-audio]
+verify_jwt = false
+entrypoint = "./functions/transcribe-audio/index.ts"
